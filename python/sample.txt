@@ -1,0 +1,3 @@
+Python makes file I/O easy!
+No need to worry about closing files.
+Context managers handle it automatically!
